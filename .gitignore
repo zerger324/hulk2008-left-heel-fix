@@ -1,0 +1,11 @@
+.runtime/
+**/.runtime/
+temp/
+dist/
+__pycache__/
+*.pyc
+*.ARC
+*.bak
+*.bin
+*.exe
+HulkLeftHeelPatch-Backups/
